@@ -3,9 +3,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/harshit-tomar-90a69242b/"><img src="assets/linkedin.svg" width="148" alt="LinkedIn"></a> &nbsp;
   <a href="https://leetcode.com/u/Harshit_Tomar55/"><img src="assets/leetcode.svg" width="160" alt="LeetCode"></a> &nbsp;
-  <a href="mailto:harshittomar706@gmail.com"><img src="assets/gmail.svg" width="150" alt="Email me"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com"><img src="assets/gmail.svg" width="150" alt="Email me"></a>
 </p>
-<p align="center"><a href="mailto:harshittomar706@gmail.com">harshittomar706@gmail.com</a> &nbsp; · &nbsp; <strong>Portfolio</strong> · Coming soon</p>
+<p align="center"><strong>Portfolio</strong> · Coming soon</p>
 
 I'm Harshit, an **AI developer** working in Python. I build retrieval-augmented generation (RAG) systems that let students check answers against their notes, and computer vision tools that turn hand gestures into text.
 
@@ -37,4 +37,4 @@ What happens when a restaurant has food to spare, a kitchen has room and a volun
 
 ---
 
-**Working on education or accessibility tools?** [Tell me what you're building.](mailto:harshittomar706@gmail.com)
+**Working on education or accessibility tools?** [Tell me what you're building.](https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com)
