@@ -21,4 +21,6 @@ I'm Harshit, an **AI developer** working in Python. I build retrieval-augmented 
 
 [Try the RescueMesh demo with simulated data ↗](https://rescuemesh-coordinator.vercel.app)
 
-[![Email harshittomar706@gmail.com in Gmail](assets/contact.svg)](https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com)
+[![Open Gmail compose](assets/email-neon.svg)](https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com)
+
+<p align="center"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=harshittomar706%40gmail.com"><strong>harshittomar706@gmail.com</strong></a></p>
