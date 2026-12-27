@@ -11,30 +11,14 @@ I'm Harshit, an **AI developer** working in Python. I build retrieval-augmented 
 
 ## Selected projects
 
-### [StudyAI](https://github.com/harshit-tomar-dev/local-rag-app) &nbsp; / &nbsp; Study with sources
+[![StudyAI — Ask questions about your notes and follow each citation back to the original passage. Python   /   FastAPI   /   Hybrid search   /   Ollama](assets/local-rag-app.svg)](https://github.com/harshit-tomar-dev/local-rag-app)
 
-Ask a question about your study material, then follow the citations back to the passages behind the answer. Students can switch between local models running through Ollama and hosted models without changing how they search their notes.
+[![Sign Language to Text — Turn supported hand gestures into live chat messages using 21 tracked landmarks. Python   /   MediaPipe   /   OpenCV   /   WebSockets](assets/sign-language-to-text.svg)](https://github.com/harshit-tomar-dev/sign-language-to-text)
 
-`Python`  `FastAPI`  `Hybrid retrieval`  `Ollama`
+[![LibraX — Search a university catalog, check out books and manage returns and fines in one app. Java   /   Spring Boot   /   React   /   SQLite](assets/librax.svg)](https://github.com/harshit-tomar-dev/librax)
 
-### [Sign Language to Text](https://github.com/harshit-tomar-dev/sign-language-to-text) &nbsp; / &nbsp; From webcam to chat
+[![RescueMesh — Match surplus meals with kitchens and drivers. A person reviews each proposed pickup. JavaScript   /   Agent coordination   /   Simulation](assets/rescuemesh.svg)](https://github.com/harshit-tomar-dev/rescuemesh)
 
-I turn 21 hand landmarks into 63 coordinates per frame. A random forest classifies supported gestures, and a WebSocket connection sends the resulting text into a two-person chat.
+[Try the RescueMesh demo with simulated data ↗](https://rescuemesh-coordinator.vercel.app)
 
-`Python`  `MediaPipe`  `OpenCV`  `scikit-learn`  `WebSockets`
-
-### [LibraX](https://github.com/harshit-tomar-dev/librax) &nbsp; / &nbsp; A university library in one app
-
-I connected a React catalog to a Spring Boot API so readers can look up books and staff can handle loans, returns and fines. Google Books supplies catalog details, and the library assistant helps readers find their next book.
-
-`Java`  `Spring Boot`  `React`  `TypeScript`  `SQLite`
-
-### [RescueMesh](https://github.com/harshit-tomar-dev/rescuemesh) &nbsp; / &nbsp; Coordinating surplus food pickups
-
-What happens when a restaurant has food to spare, a kitchen has room and a volunteer can drive? This prototype matches offers across independent sites and leaves dispatch approval to a person.
-
-[Try the demo with simulated data ↗](https://rescuemesh-coordinator.vercel.app)
-
----
-
-**Working on education or accessibility tools?** [Tell me what you're building.](https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com)
+[![Email me in Gmail](assets/contact.svg)](https://mail.google.com/mail/?view=cm&fs=1&to=harshittomar706%40gmail.com)

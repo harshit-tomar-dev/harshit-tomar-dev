@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" width="960" height="148" color="#adff81" font-family="Arial,Helvetica,sans-serif">
+<defs>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#384253"/></pattern>
+<radialGradient id="halo"><stop stop-color="#adff81" stop-opacity=".18"/><stop offset="1" stop-color="#adff81" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x2=".9" y2="1"><stop stop-color="#adff81" stop-opacity=".54"/><stop offset="1" stop-color="#adff81" stop-opacity=".05"/></linearGradient>
+<radialGradient id="bead" cx=".3" cy=".26" r=".8"><stop stop-color="white"/><stop offset=".45" stop-color="#adff81"/><stop offset="1" stop-color="#adff81" stop-opacity=".18"/></radialGradient>
+</defs>
+<style>
+@keyframes lift{50%{transform:translateY(-11px)}}
+@keyframes scan{0%,100%{transform:translateY(-79px)}50%{transform:translateY(74px)}}
+@keyframes run{to{stroke-dashoffset:-120}}
+@keyframes glow{50%{opacity:.25}}
+@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.scan{animation:scan 5s ease-in-out infinite}.run{animation:run 5s linear infinite}.glow{animation:glow 2.8s ease-in-out infinite}}
+</style>
+<rect width="960" height="148" fill="#0b1016" rx="19"/>
+<rect x="605" width="350" height="148" fill="url(#dots)"/>
+<ellipse cx="777" cy="74" rx="184" ry="166" fill="url(#halo)"/><g class="float"><path fill="none" stroke="hsl(107,88%,70%)" opacity=".75" d="M420 160 C540 170 590 -85 710 63 S880 210 980 -28"/>
+<path fill="none" stroke="hsl(110,88%,70%)" opacity=".75" d="M420 163 C540 161 590 -73 710 66 S880 200 980 -22"/>
+<path fill="none" stroke="hsl(113,88%,70%)" opacity=".75" d="M420 166 C540 152 590 -61 710 69 S880 190 980 -16"/>
+<path fill="none" stroke="hsl(116,88%,70%)" opacity=".75" d="M420 169 C540 143 590 -49 710 72 S880 180 980 -10"/>
+<path fill="none" stroke="hsl(119,88%,70%)" opacity=".75" d="M420 172 C540 134 590 -37 710 75 S880 170 980 -4"/>
+<path fill="none" stroke="hsl(122,88%,70%)" opacity=".75" d="M420 175 C540 125 590 -25 710 78 S880 160 980 2"/>
+<path fill="none" stroke="hsl(125,88%,70%)" opacity=".75" d="M420 178 C540 116 590 -13 710 81 S880 150 980 8"/>
+<path fill="none" stroke="hsl(128,88%,70%)" opacity=".75" d="M420 181 C540 107 590 -1 710 84 S880 140 980 14"/>
+<path fill="none" stroke="hsl(131,88%,70%)" opacity=".75" d="M420 184 C540 98 590 11 710 87 S880 130 980 20"/>
+<path fill="none" stroke="hsl(134,88%,70%)" opacity=".75" d="M420 187 C540 89 590 23 710 90 S880 120 980 26"/>
+<path fill="none" stroke="hsl(137,88%,70%)" opacity=".75" d="M420 190 C540 80 590 35 710 93 S880 110 980 32"/>
+<path fill="none" stroke="hsl(140,88%,70%)" opacity=".75" d="M420 193 C540 71 590 47 710 96 S880 100 980 38"/>
+<path fill="none" stroke="hsl(143,88%,70%)" opacity=".75" d="M420 196 C540 62 590 59 710 99 S880 90 980 44"/>
+<path fill="none" stroke="hsl(146,88%,70%)" opacity=".75" d="M420 199 C540 53 590 71 710 102 S880 80 980 50"/>
+<path fill="none" stroke="hsl(149,88%,70%)" opacity=".75" d="M420 202 C540 44 590 83 710 105 S880 70 980 56"/>
+<path fill="none" stroke="hsl(152,88%,70%)" opacity=".75" d="M420 205 C540 35 590 95 710 108 S880 60 980 62"/>
+<path fill="none" stroke="hsl(155,88%,70%)" opacity=".75" d="M420 208 C540 26 590 107 710 111 S880 50 980 68"/>
+<path fill="none" stroke="hsl(158,88%,70%)" opacity=".75" d="M420 211 C540 17 590 119 710 114 S880 40 980 74"/>
+<path fill="none" stroke="hsl(161,88%,70%)" opacity=".75" d="M420 214 C540 8 590 131 710 117 S880 30 980 80"/>
+<path fill="none" stroke="hsl(164,88%,70%)" opacity=".75" d="M420 217 C540 -1 590 143 710 120 S880 20 980 86"/>
+<path fill="none" stroke="hsl(167,88%,70%)" opacity=".75" d="M420 220 C540 -10 590 155 710 123 S880 10 980 92"/>
+<path fill="none" stroke="hsl(170,88%,70%)" opacity=".75" d="M420 223 C540 -19 590 167 710 126 S880 0 980 98"/>
+<path fill="none" stroke="hsl(173,88%,70%)" opacity=".75" d="M420 226 C540 -28 590 179 710 129 S880 -10 980 104"/>
+<path fill="none" stroke="hsl(176,88%,70%)" opacity=".75" d="M420 229 C540 -37 590 191 710 132 S880 -20 980 110"/></g><text x="36" y="54" font-size="19" fill="#adff81" letter-spacing="2" font-family="monospace">GET IN TOUCH</text><text x="34" y="109" font-size="42" fill="white" font-weight="bold">Email me ↗</text></svg>
