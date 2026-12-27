@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshit-tomar-90a69242b/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Harshit_Tomar55/"><b>LeetCode</b></a> &nbsp; · &nbsp;
   <a href="mailto:harshittomar706@gmail.com"><b>Email me</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/harshit-tomar-dev/harshit-tomar-portfolio"><b>Portfolio source</b></a>
 </p>
