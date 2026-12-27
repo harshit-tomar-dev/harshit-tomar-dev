@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Harshit Tomar — AI developer">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle r="1.15" cx="2" cy="2" fill="#304047"/></pattern></defs>
+<rect width="1200" height="370" rx="20" fill="#0b1016"/>
+<rect x="690" width="500" height="370" fill="url(#grid)"/>
+<g fill="none" stroke-width="1.6" transform="rotate(-21 946 182)"><ellipse rx="86" ry="43" transform="translate(1049.00 182.00) rotate(30.00)" stroke="hsl(155,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1054.28 188.55) rotate(33.82)" stroke="hsl(159,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1058.39 195.69) rotate(35.86)" stroke="hsl(163,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1060.95 203.25) rotate(36.28)" stroke="hsl(167,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1061.63 210.98) rotate(35.36)" stroke="hsl(171,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1060.25 218.58) rotate(33.43)" stroke="hsl(174,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1056.74 225.75) rotate(30.90)" stroke="hsl(178,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1051.22 232.18) rotate(28.22)" stroke="hsl(181,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1043.90 237.63) rotate(25.84)" stroke="hsl(184,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1035.13 241.90) rotate(24.21)" stroke="hsl(188,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1025.33 244.91) rotate(23.69)" stroke="hsl(190,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1014.94 246.66) rotate(24.63)" stroke="hsl(193,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1004.41 247.26) rotate(27.25)" stroke="hsl(195,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(994.12 246.91) rotate(31.68)" stroke="hsl(197,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(984.37 245.86) rotate(37.94)" stroke="hsl(199,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(975.36 244.43) rotate(45.94)" stroke="hsl(200,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(967.13 242.91) rotate(55.47)" stroke="hsl(202,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(959.62 241.60) rotate(66.25)" stroke="hsl(202,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(952.66 240.71) rotate(77.90)" stroke="hsl(203,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(946.00 240.40) rotate(90.00)" stroke="hsl(203,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(939.34 240.71) rotate(102.10)" stroke="hsl(203,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(932.38 241.60) rotate(113.75)" stroke="hsl(202,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(924.87 242.91) rotate(124.53)" stroke="hsl(202,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(916.64 244.43) rotate(134.06)" stroke="hsl(200,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(907.63 245.86) rotate(142.06)" stroke="hsl(199,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(897.88 246.91) rotate(148.32)" stroke="hsl(197,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(887.59 247.26) rotate(152.75)" stroke="hsl(195,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(877.06 246.66) rotate(155.37)" stroke="hsl(193,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(866.67 244.91) rotate(156.31)" stroke="hsl(190,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(856.87 241.90) rotate(155.79)" stroke="hsl(188,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(848.10 237.63) rotate(154.16)" stroke="hsl(184,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(840.78 232.18) rotate(151.78)" stroke="hsl(181,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(835.26 225.75) rotate(149.10)" stroke="hsl(178,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(831.75 218.58) rotate(146.57)" stroke="hsl(174,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(830.37 210.98) rotate(144.64)" stroke="hsl(171,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(831.05 203.25) rotate(143.72)" stroke="hsl(167,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(833.61 195.69) rotate(144.14)" stroke="hsl(163,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(837.72 188.55) rotate(146.18)" stroke="hsl(159,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(843.00 182.00) rotate(150.00)" stroke="hsl(155,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(848.98 176.13) rotate(155.65)" stroke="hsl(151,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(855.20 170.94) rotate(163.09)" stroke="hsl(147,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(861.25 166.33) rotate(172.14)" stroke="hsl(143,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(866.79 162.15) rotate(182.54)" stroke="hsl(139,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(871.60 158.18) rotate(193.94)" stroke="hsl(136,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(875.57 154.18) rotate(205.94)" stroke="hsl(132,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(878.76 149.93) rotate(218.10)" stroke="hsl(129,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(881.34 145.26) rotate(229.95)" stroke="hsl(126,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(883.57 140.05) rotate(241.06)" stroke="hsl(122,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(885.81 134.27) rotate(251.04)" stroke="hsl(120,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(888.41 127.99) rotate(259.58)" stroke="hsl(117,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(891.73 121.37) rotate(266.43)" stroke="hsl(115,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(896.07 114.65) rotate(271.48)" stroke="hsl(113,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(901.63 108.15) rotate(274.69)" stroke="hsl(111,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(908.47 102.20) rotate(276.17)" stroke="hsl(110,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(916.56 97.14) rotate(276.11)" stroke="hsl(108,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(925.72 93.27) rotate(274.80)" stroke="hsl(108,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(935.65 90.85) rotate(272.63)" stroke="hsl(107,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(946.00 90.02) rotate(270.00)" stroke="hsl(107,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(956.35 90.85) rotate(267.37)" stroke="hsl(107,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(966.28 93.27) rotate(265.20)" stroke="hsl(108,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(975.44 97.14) rotate(263.89)" stroke="hsl(108,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(983.53 102.20) rotate(263.83)" stroke="hsl(110,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(990.37 108.15) rotate(265.31)" stroke="hsl(111,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(995.93 114.65) rotate(268.52)" stroke="hsl(113,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1000.27 121.37) rotate(273.57)" stroke="hsl(115,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1003.59 127.99) rotate(280.42)" stroke="hsl(117,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1006.19 134.27) rotate(288.96)" stroke="hsl(120,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1008.43 140.05) rotate(298.94)" stroke="hsl(122,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1010.66 145.26) rotate(310.05)" stroke="hsl(126,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1013.24 149.93) rotate(321.90)" stroke="hsl(129,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1016.43 154.18) rotate(334.06)" stroke="hsl(132,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1020.40 158.18) rotate(346.06)" stroke="hsl(136,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1025.21 162.15) rotate(357.46)" stroke="hsl(139,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1030.75 166.33) rotate(367.86)" stroke="hsl(143,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1036.80 170.94) rotate(376.91)" stroke="hsl(147,92%,68%)"/>
+<ellipse rx="86" ry="43" transform="translate(1043.02 176.13) rotate(384.35)" stroke="hsl(151,92%,68%)"/>
+</g>
+<g font-family="Consolas,monospace" font-size="22" fill="#adff81"><path fill="#adff81" d="M60 63h12l-10 24H50zm19 0h12L81 87H69z"/><text x="109" y="83" letter-spacing="3">AI DEVELOPER</text></g>
+<text x="46" y="211" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="104" letter-spacing="-6" fill="#f4f7fb">Harshit Tomar<tspan fill="#adff81">.</tspan></text>
+<text x="55" y="293" font-family="Arial,Helvetica,sans-serif" font-size="32" fill="#c3cedb">Python   ·   RAG   ·   Computer Vision</text>
+</svg>
