@@ -14,7 +14,7 @@
 </style>
 <rect width="960" height="148" fill="#0b1016" rx="19"/>
 <rect x="605" width="350" height="148" fill="url(#dots)"/>
-<ellipse cx="777" cy="74" rx="184" ry="166" fill="url(#halo)"/><g class="float"><path fill="none" stroke="hsl(107,88%,70%)" opacity=".75" d="M420 160 C540 170 590 -85 710 63 S880 210 980 -28"/>
+<ellipse cx="777" cy="74" rx="184" ry="166" fill="url(#halo)"/><g transform="translate(240 0) scale(.75 1)"><g class="float"><path fill="none" stroke="hsl(107,88%,70%)" opacity=".75" d="M420 160 C540 170 590 -85 710 63 S880 210 980 -28"/>
 <path fill="none" stroke="hsl(110,88%,70%)" opacity=".75" d="M420 163 C540 161 590 -73 710 66 S880 200 980 -22"/>
 <path fill="none" stroke="hsl(113,88%,70%)" opacity=".75" d="M420 166 C540 152 590 -61 710 69 S880 190 980 -16"/>
 <path fill="none" stroke="hsl(116,88%,70%)" opacity=".75" d="M420 169 C540 143 590 -49 710 72 S880 180 980 -10"/>
@@ -37,4 +37,11 @@
 <path fill="none" stroke="hsl(167,88%,70%)" opacity=".75" d="M420 220 C540 -10 590 155 710 123 S880 10 980 92"/>
 <path fill="none" stroke="hsl(170,88%,70%)" opacity=".75" d="M420 223 C540 -19 590 167 710 126 S880 0 980 98"/>
 <path fill="none" stroke="hsl(173,88%,70%)" opacity=".75" d="M420 226 C540 -28 590 179 710 129 S880 -10 980 104"/>
-<path fill="none" stroke="hsl(176,88%,70%)" opacity=".75" d="M420 229 C540 -37 590 191 710 132 S880 -20 980 110"/></g><text x="36" y="54" font-size="19" fill="#adff81" letter-spacing="2" font-family="monospace">GET IN TOUCH</text><text x="34" y="109" font-size="42" fill="white" font-weight="bold">Email me ↗</text></svg>
+<path fill="none" stroke="hsl(176,88%,70%)" opacity=".75" d="M420 229 C540 -37 590 191 710 132 S880 -20 980 110"/></g></g>
+<g transform="translate(36 32)" stroke="#adff81" stroke-width="2" fill="none" stroke-linejoin="round">
+<rect width="26" height="18" rx="3"/><path d="M1 2l12 9 12-9"/>
+</g>
+<text x="76" y="48" font-size="18" fill="#adff81" letter-spacing="2" font-family="monospace">GET IN TOUCH</text>
+<text x="34" y="104" font-size="33" font-weight="bold" fill="#f6faff" textLength="470" lengthAdjust="spacingAndGlyphs">harshittomar706<tspan fill="#adff81">@</tspan><tspan fill="#72ebda">gmail.com</tspan></text>
+<path d="M528 102l21-21m-19 0h19v19" fill="none" stroke="#adff81" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
