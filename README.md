@@ -1,11 +1,11 @@
 ![Harshit Tomar — AI developer working with Python, RAG and computer vision](assets/harshit.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/harshit-tomar-90a69242b/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="https://leetcode.com/u/Harshit_Tomar55/"><b>LeetCode</b></a> &nbsp; · &nbsp;
-  <a href="mailto:harshittomar706@gmail.com"><b>Email me</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/harshit-tomar-dev/harshit-tomar-portfolio"><b>Portfolio source</b></a>
+  <a href="https://www.linkedin.com/in/harshit-tomar-90a69242b/"><img src="assets/linkedin.svg" width="148" alt="LinkedIn"></a> &nbsp;
+  <a href="https://leetcode.com/u/Harshit_Tomar55/"><img src="assets/leetcode.svg" width="160" alt="LeetCode"></a> &nbsp;
+  <a href="mailto:harshittomar706@gmail.com"><img src="assets/gmail.svg" width="150" alt="Email me"></a>
 </p>
+<p align="center"><a href="mailto:harshittomar706@gmail.com">harshittomar706@gmail.com</a> &nbsp; · &nbsp; <strong>Portfolio</strong> · Coming soon</p>
 
 I'm Harshit, an **AI developer** working in Python. I build retrieval-augmented generation (RAG) systems that let students check answers against their notes, and computer vision tools that turn hand gestures into text.
 
