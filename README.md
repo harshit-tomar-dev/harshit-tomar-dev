@@ -11,6 +11,10 @@ I'm Harshit, an **AI developer** working in Python. I build retrieval-augmented 
 
 ## Selected projects
 
+[![Placement Pilot — track applications, interview dates and follow-ups](assets/placement-pilot.svg)](https://github.com/harshit-tomar-dev/placement-pilot)
+
+[Try Placement Pilot ↗](https://harshit-tomar-dev.github.io/placement-pilot/) · [Explore the source](https://github.com/harshit-tomar-dev/placement-pilot)
+
 [![StudyAI — Ask questions about your notes and follow each citation back to the original passage. Python   /   FastAPI   /   Hybrid search   /   Ollama](assets/local-rag-app.svg)](https://github.com/harshit-tomar-dev/local-rag-app)
 
 [![Sign Language to Text — Turn supported hand gestures into live chat messages using 21 tracked landmarks. Python   /   MediaPipe   /   OpenCV   /   WebSockets](assets/sign-language-to-text.svg)](https://github.com/harshit-tomar-dev/sign-language-to-text)

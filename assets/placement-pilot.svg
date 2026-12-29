@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 254" width="960" height="254" color="#adff81" font-family="Arial,Helvetica,sans-serif">
+<defs>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#384253"/></pattern>
+<radialGradient id="halo"><stop stop-color="#adff81" stop-opacity=".18"/><stop offset="1" stop-color="#adff81" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x2=".9" y2="1"><stop stop-color="#adff81" stop-opacity=".54"/><stop offset="1" stop-color="#adff81" stop-opacity=".05"/></linearGradient>
+<radialGradient id="bead" cx=".3" cy=".26" r=".8"><stop stop-color="white"/><stop offset=".45" stop-color="#adff81"/><stop offset="1" stop-color="#adff81" stop-opacity=".18"/></radialGradient>
+</defs>
+<style>
+@keyframes lift{50%{transform:translateY(-11px)}}
+@keyframes scan{0%,100%{transform:translateY(-79px)}50%{transform:translateY(74px)}}
+@keyframes run{to{stroke-dashoffset:-120}}
+@keyframes glow{50%{opacity:.25}}
+@media(prefers-reduced-motion:no-preference){.float{animation:lift 4s ease-in-out infinite}.scan{animation:scan 5s ease-in-out infinite}.run{animation:run 5s linear infinite}.glow{animation:glow 2.8s ease-in-out infinite}}
+</style>
+<rect width="960" height="254" fill="#0b1016" rx="19"/>
+<rect x="605" width="350" height="254" fill="url(#dots)"/>
+<ellipse cx="777" cy="127" rx="184" ry="166" fill="url(#halo)"/>
+<text x="36" y="42" font-family="monospace" font-size="17" letter-spacing="2" fill="#adff81">FEATURED  /  STUDENT TOOLS</text>
+<text x="33" y="98" font-size="47" font-weight="bold" letter-spacing="-1.6" fill="#f6f8ff">Placement Pilot</text>
+<path d="M901 48l21 -21m-19 0h19v19" stroke="#adff81" stroke-width="3" fill="none"/>
+<g font-size="23" fill="#ced8e4"><text x="36" y="142">Track applications, prepare for interviews and</text><text x="36" y="172">see which follow-up needs attention first.</text></g>
+<text x="36" y="222" fill="#adff81" font-size="19" font-weight="bold">JavaScript   /   Browser storage   /   JSON backups</text>
+<g transform="translate(523 28) scale(.91)"><g class="float"><g transform="translate(268 110)" fill="none" stroke="#8881e2" opacity=".58"><circle r="77"/><circle r="105"/><circle r="134"/><circle r="166"/></g>
+<path d="M-4 165C180 240 170 57 105 112S205 230 269 105" fill="none" stroke="#cbf490" stroke-width="2" stroke-dasharray="6 6"/>
+<g transform="rotate(-8 270 100)"><path d="M172 86L357 36 260 172 244 114Z" fill="#e6ffbb"/><path d="M244 114L357 36 216 104 207 146Z" fill="#95d878"/><path d="M207 146L244 114 250 132Z" fill="#488379"/></g>
+<path d="M367 130v28m-14-14h28M141 44v18m-9-9h18" stroke="white" stroke-width="3"/>
+</g></g></svg>
